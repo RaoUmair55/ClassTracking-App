@@ -1,0 +1,6 @@
+{
+  "name": "ClassNav",
+  "description": "University schedule management app with AI timetable scanner, current class timer, assignment tracking, course notes with photo attachments, weekly calendar grid, and persistent notifications.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
